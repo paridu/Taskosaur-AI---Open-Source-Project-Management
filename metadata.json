@@ -1,0 +1,7 @@
+{
+  "name": "Taskosaur AI - Open Source Project Management",
+  "description": "A high-performance project management dashboard powered by Gemini AI, designed for open-source maintenance and task execution.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
